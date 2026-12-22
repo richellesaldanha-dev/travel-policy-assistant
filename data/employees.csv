@@ -1,0 +1,5 @@
+employee_id,name,country,employee_type,department,eligibility_status
+EMP001,Aarav Sharma,India,Full-Time,Engineering,Eligible
+EMP002,Priya Nair,India,Intern,Operations,Not Eligible
+EMP003,John Miller,US,Full-Time,Sales,Eligible
+EMP004,Sarah Jenkins,US,Contractor,Marketing,Not Eligible
